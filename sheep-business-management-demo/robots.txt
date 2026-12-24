@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamed3042.github.io/sheep-business-management-demo/sitemap.xml

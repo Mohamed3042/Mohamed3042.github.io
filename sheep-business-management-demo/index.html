@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#14180f">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="description" content="A public, read-only tour of Mohamed Mahmoud's Arabic-first Sheep Business Management System. Product implementation and operational data remain private.">
+    <meta property="og:title" content="Sheep Business Management System — Public Tour">
+    <meta property="og:description" content="See the workflow, evidence, and privacy boundary. Synthetic demo data; no product source distributed.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mohamed3042.github.io/sheep-business-management-demo/">
+    <meta property="og:image" content="https://mohamed3042.github.io/sheep-business-management-demo/assets/synthetic-dashboard.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="canonical" href="https://mohamed3042.github.io/sheep-business-management-demo/">
+    <link rel="icon" type="image/png" href="assets/synthetic-dashboard.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+    <title>Sheep Business Management System — Public Tour</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header" aria-label="Primary" data-i18n-aria="primaryLabel">
+      <a class="brand" href="#top" aria-label="Sheep Business Management System home" data-i18n-aria="brandHomeLabel">
+        <span class="brand-mark" aria-hidden="true">س</span>
+        <span class="brand-copy">
+          <span>SBMS / 04</span>
+          <strong data-i18n="brand">Flock operations</strong>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Page sections" data-i18n-aria="sectionsLabel">
+        <a href="#tour" data-i18n="navTour">Tour</a>
+        <a href="#privacy" data-i18n="navPrivacy">Privacy</a>
+        <a href="#evidence" data-i18n="navEvidence">Evidence</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="language-toggle" id="localeToggle" type="button" aria-label="Arabic interface" aria-pressed="false">
+          <span aria-hidden="true">EN</span>
+          <span class="toggle-rule" aria-hidden="true"></span>
+          <span aria-hidden="true">عربي</span>
+        </button>
+        <a class="repo-link" href="https://github.com/Mohamed3042/sheep-business-management-demo" target="_blank" rel="noreferrer">
+          <span data-i18n="repoShort">Public repo</span>
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <h1 id="hero-title" data-i18n="heroTitle">A working flock system, viewed through a public window.</h1>
+          <p class="hero-summary" data-i18n="heroSummary">Follow the daily operating loop—from flock status to paper intake to audit history—without receiving the private product code.</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#tour"><span data-i18n="enterTour">Enter the guided tour</span></a>
+            <a class="text-action" href="#privacy" data-i18n="seeBoundary">See what stays private</a>
+          </div>
+          <dl class="hero-boundary" aria-label="Public and private boundary" data-i18n-aria="boundaryLabel">
+            <div>
+              <dt data-i18n="publicTour">PUBLIC TOUR</dt>
+              <dd data-i18n="publicTourDetail">Rendered interface · synthetic data · measured proof</dd>
+            </div>
+            <div>
+              <dt data-i18n="privateProduct">PRIVATE PRODUCT</dt>
+              <dd data-i18n="privateProductDetail">Source · rule implementation · database · release packages</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="vault-frame" aria-labelledby="hero-screen-caption">
+          <div class="window-bar" aria-hidden="true">
+            <span class="window-lights"><i></i><i></i><i></i></span>
+            <span data-i18n="windowView">READ-ONLY VIEW / 01</span>
+          </div>
+          <div class="screen-wrap">
+            <img id="heroImage" src="assets/synthetic-dashboard.png" alt="Arabic flock dashboard using synthetic data" data-i18n-alt="heroImageAlt" width="3200" height="2024">
+            <span class="synthetic-stamp" data-i18n="synthetic">Synthetic demo data</span>
+          </div>
+          <figcaption id="hero-screen-caption"><span data-i18n="heroCaption">Rendered product evidence</span><span aria-hidden="true">•</span><span data-i18n="heroCaptionScope">No live farm data</span></figcaption>
+          <div class="privacy-rail" aria-hidden="true"><span data-i18n="railProduct">PRIVATE PRODUCT</span><strong data-i18n="railLocked">LOCKED</strong></div>
+        </figure>
+      </section>
+
+      <section class="proof-ribbon" aria-label="Release proof" data-i18n-aria="releaseProofLabel">
+        <p class="proof-intro" data-i18n="proofIntro">BOUNDED RELEASE PROOF</p>
+        <dl class="proof-measures">
+          <div><dt>v4.0.0</dt><dd data-i18n="metricRelease">release scope</dd></div>
+          <div><dt>10</dt><dd data-i18n="metricForms">QR-headed A4 forms</dd></div>
+          <div><dt>18/18</dt><dd data-i18n="metricGate">local verification suite</dd></div>
+          <div><dt>85</dt><dd data-i18n="metricSynthetic">synthetic animals shown</dd></div>
+        </dl>
+      </section>
+
+      <section class="tour-section" id="tour" aria-labelledby="tour-title">
+        <div class="tour-intro">
+          <p class="section-number">01 / <span data-i18n="guidedUse">GUIDED USE</span></p>
+          <h2 id="tour-title" data-i18n="tourTitle">From morning count to traceable action.</h2>
+          <p data-i18n="tourLead">This is a read-only walkthrough of the operating loop. Select a stage; the application itself stays private.</p>
+          <ol class="intake-pipeline" aria-label="Paper intake sequence" data-i18n-aria="pipelineLabel">
+            <li><span>01</span><strong data-i18n="pipePaper">Paper form</strong></li>
+            <li><span>02</span><strong data-i18n="pipeDraft">Arabic OCR draft</strong></li>
+            <li><span>03</span><strong data-i18n="pipeReview">Human review</strong></li>
+            <li><span>04</span><strong data-i18n="pipeAudit">Audited change</strong></li>
+          </ol>
+        </div>
+
+        <div class="tour-viewer">
+          <div class="stage-tabs" role="tablist" aria-label="Product tour stages" data-i18n-aria="stagesLabel">
+            <button id="tab-0" type="button" role="tab" aria-selected="true" aria-controls="panel-0" tabindex="0" data-stage="0">
+              <span>01</span><strong data-i18n="tabOverview">Know today</strong>
+            </button>
+            <button id="tab-1" type="button" role="tab" aria-selected="false" aria-controls="panel-0" tabindex="-1" data-stage="1">
+              <span>02</span><strong data-i18n="tabFlock">Review the flock</strong>
+            </button>
+            <button id="tab-2" type="button" role="tab" aria-selected="false" aria-controls="panel-0" tabindex="-1" data-stage="2">
+              <span>03</span><strong data-i18n="tabTrace">Trace changes</strong>
+            </button>
+          </div>
+
+          <div class="stage-panel" id="panel-0" role="tabpanel" aria-labelledby="tab-0">
+            <figure class="stage-screen">
+              <img id="stageImage" src="assets/synthetic-dashboard.png" alt="Arabic flock dashboard using synthetic data" width="3200" height="2024">
+              <div class="screen-overlay">
+                <span><i aria-hidden="true"></i><span data-i18n="readOnly">READ-ONLY</span></span>
+                <a id="screenExpand" href="assets/synthetic-dashboard.png" target="_blank" rel="noreferrer"><span data-i18n="openImage">Open full image</span></a>
+              </div>
+            </figure>
+            <div class="stage-note" aria-live="polite">
+              <p class="stage-count"><span id="stageCount">01</span> / 03</p>
+              <div>
+                <h3 id="stageTitle">See the whole flock before acting.</h3>
+                <p id="stageDescription">The Arabic dashboard condenses 85 synthetic animals into today’s status, exceptions, and next actions.</p>
+              </div>
+              <button id="nextStage" type="button"><span data-i18n="nextStage">Next stage</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="privacy-section" id="privacy" aria-labelledby="privacy-title">
+        <div class="privacy-heading">
+          <p class="section-number">02 / <span data-i18n="privacyLabel">PRIVACY BOUNDARY</span></p>
+          <h2 id="privacy-title" data-i18n="privacyTitle">The experience is public. The implementation is sealed.</h2>
+          <p data-i18n="privacyLead">A browser must receive this tour’s HTML, CSS, and presentation JavaScript. It never receives product logic or operational data.</p>
+        </div>
+
+        <div class="vault-boundary">
+          <article class="boundary-side public-side">
+            <p class="boundary-state"><span aria-hidden="true">◉</span><span data-i18n="leavesVault">LEAVES THE VAULT</span></p>
+            <h3 data-i18n="publicLayer">Public presentation layer</h3>
+            <ul>
+              <li data-i18n="publicOne">Permanently labeled rendered screenshots</li>
+              <li data-i18n="publicTwo">Synthetic demo records only</li>
+              <li data-i18n="publicThree">This guided, read-only tour</li>
+              <li data-i18n="publicFour">Qualified release evidence</li>
+            </ul>
+            <p class="boundary-foot" data-i18n="publicFoot">Inspect it, share it, evaluate the workflow.</p>
+          </article>
+
+          <div class="vault-seal" aria-hidden="true"><span>04</span><strong data-i18n="seal">SEALED</strong></div>
+
+          <article class="boundary-side private-side">
+            <p class="boundary-state"><span aria-hidden="true">●</span><span data-i18n="staysVault">STAYS IN THE VAULT</span></p>
+            <h3 data-i18n="privateLayer">Private product layer</h3>
+            <ul>
+              <li data-i18n="privateOne">Application source and Git history</li>
+              <li data-i18n="privateTwo">Rule and data-model implementation</li>
+              <li data-i18n="privateThree">Database and operational records</li>
+              <li data-i18n="privateFour">Installers, signing, and release packages</li>
+            </ul>
+            <p class="boundary-foot" data-i18n="privateFoot">Not copied, bundled, embedded, or linked for download.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="evidence-section" id="evidence" aria-labelledby="evidence-title">
+        <div class="evidence-heading">
+          <p class="section-number">03 / <span data-i18n="evidenceLabel">MEASURED EVIDENCE</span></p>
+          <h2 id="evidence-title" data-i18n="evidenceTitle">Proof, with its edges still visible.</h2>
+          <p data-i18n="evidenceLead">The numbers below describe the local v4.0.0 release evidence—not a live farm deployment.</p>
+        </div>
+
+        <dl class="evidence-ledger">
+          <div>
+            <dt><span>01</span><strong data-i18n="evidenceReleaseTitle">Release discipline</strong></dt>
+            <dd><b>18/18</b><span data-i18n="evidenceReleaseBody">the v4.0.0 local verification suite passed; a separate packaged-app smoke also passed.</span></dd>
+          </div>
+          <div>
+            <dt><span>02</span><strong data-i18n="evidencePaperTitle">Paper bridge</strong></dt>
+            <dd><b>10</b><span data-i18n="evidencePaperBody">QR-headed Arabic A4 forms feed a review-first local OCR workflow.</span></dd>
+          </div>
+          <div>
+            <dt><span>03</span><strong data-i18n="evidenceTraceTitle">Traceability</strong></dt>
+            <dd><b data-i18n="atomicMetric">ALL / NONE</b><span data-i18n="evidenceTraceBody">selected reviewed drafts apply in one transaction or none do, with an inspectable history.</span></dd>
+          </div>
+        </dl>
+
+        <aside class="evidence-boundary" aria-label="Claim boundary" data-i18n-aria="claimBoundaryLabel">
+          <strong data-i18n="notClaimed">NOT CLAIMED HERE</strong>
+          <p data-i18n="notClaimedBody">Live-farm deployment, real-world savings, veterinary authority, perfect OCR across every handwriting style, or public access to the product source.</p>
+          <a class="evidence-receipt" href="https://github.com/Mohamed3042/sheep-business-management-demo/blob/main/EVIDENCE.md" target="_blank" rel="noreferrer" data-i18n="evidenceReceipt">Read the dated claim receipt</a>
+        </aside>
+      </section>
+
+      <section class="closing-section" aria-labelledby="closing-title">
+        <p class="section-number">04 / <span data-i18n="closingLabel">PUBLIC WINDOW</span></p>
+        <h2 id="closing-title" data-i18n="closingTitle">See the system. Keep its implementation sealed.</h2>
+        <div class="closing-actions">
+          <a class="primary-action light" href="#tour"><span data-i18n="replayTour">Replay the tour</span></a>
+          <a class="text-action light-link" href="https://github.com/Mohamed3042/sheep-business-management-demo" target="_blank" rel="noreferrer"><span data-i18n="inspectRepo">Inspect the public demo repo</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p><strong>Mohamed Mahmoud</strong><span data-i18n="footerRole">Product builder</span></p>
+      <p><span data-i18n="footerScope">Public tour only · product source remains private</span><span>© 2026</span></p>
+    </footer>
+
+    <nav class="mobile-nav" aria-label="Page sections" data-i18n-aria="sectionsLabel">
+      <a href="#tour"><span>01</span><strong data-i18n="navTour">Tour</strong></a>
+      <a href="#privacy"><span>02</span><strong data-i18n="navPrivacy">Privacy</strong></a>
+      <a href="#evidence"><span>03</span><strong data-i18n="navEvidence">Evidence</strong></a>
+    </nav>
+  </body>
+</html>

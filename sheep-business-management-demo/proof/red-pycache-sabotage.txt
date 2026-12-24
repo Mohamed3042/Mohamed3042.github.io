@@ -1,0 +1,5 @@
+DEMO_GATE RED | 124 passed | 2 failed
+FAIL privacy:exact-publish-allowlist: tools/__pycache__/boundary-fixture.pyc
+FAIL privacy:no-product-artifacts: tools/__pycache__/boundary-fixture.pyc
+
+Measured after removing the former skipped-directory exemption. The temporary fixture was removed before the final GREEN run.

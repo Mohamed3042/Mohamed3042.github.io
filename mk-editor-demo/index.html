@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-public-demo="true">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#0b1111">
+    <meta name="referrer" content="no-referrer">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'none'; font-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    >
+    <meta
+      name="description"
+      content="A public, simulated tour of MK Editor's Arabic-first packaging, image, video, and Ask MK workflow. The production source remains private."
+    >
+    <meta property="og:title" content="MK Editor Studio Demo">
+    <meta property="og:description" content="See the workflow without receiving the production source.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mohamed3042.github.io/mk-editor-demo/">
+    <meta property="og:image" content="https://mohamed3042.github.io/mk-editor-demo/assets/image-workspace.png">
+    <link rel="canonical" href="https://mohamed3042.github.io/mk-editor-demo/">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+    <title>MK Editor Studio Demo</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#demo" data-i18n="skip">Skip to the demo</a>
+
+    <header class="site-header" aria-label="Primary navigation" data-i18n-aria="primaryNav">
+      <a class="brand" href="#top" aria-label="MK Editor Studio Demo home" data-i18n-aria="homeLabel">
+        <span class="brand-mark" aria-hidden="true">MK</span>
+        <span class="brand-copy" lang="en">
+          <strong>MK Editor</strong>
+          <small>STUDIO / PUBLIC DEMO</small>
+        </span>
+      </a>
+      <div class="header-status" aria-label="Demo status" data-i18n-aria="demoStatus">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span data-i18n="privateShort">PRODUCT SOURCE PRIVATE</span>
+      </div>
+      <nav class="header-actions" aria-label="Page actions" data-i18n-aria="pageActions">
+        <button class="language-button" type="button" data-language-toggle lang="ar">العربية</button>
+        <a href="https://github.com/Mohamed3042/mk-editor-demo" data-i18n="repoLink">Repository</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow" lang="en"><span>MK / CONTROL TAPE</span><span>PUBLIC DEMO · v1.0.0</span></div>
+          <h1 id="hero-title" data-i18n="heroTitle">Say the edit. Review the plan. Keep the code private.</h1>
+          <p class="hero-lede" data-i18n="heroLede">
+            A guided, simulated tour of MK Editor’s packaging, image, video, and Ask MK workflow—built for people who need to understand the product without receiving its source.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-action" type="button" data-scroll-demo data-i18n="runDemo">Run the guided demo</button>
+            <a class="text-action" href="#boundary" data-i18n="seeBoundary">See what stays private</a>
+          </div>
+          <div class="boundary-note" role="note">
+            <span class="boundary-icon" aria-hidden="true">◈</span>
+            <div>
+              <strong data-i18n="privateTitle">Product source is private</strong>
+              <p data-i18n="simDisclosure">This is a simulated tour. It contains no production bundle, model, template library, API key, or customer file.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="control-tape" aria-label="Ask MK safety flow" data-i18n-aria="safetyFlow">
+          <div class="tape-head">
+            <span data-i18n="tapeLabel">ONE REQUEST / FOUR CHECKPOINTS</span>
+            <span class="live-chip" data-i18n="localOnly">LOCAL-FIRST</span>
+          </div>
+          <ol>
+            <li><span>01</span><div><strong data-i18n="flowTranscript">Transcript</strong><small data-i18n="flowTranscriptNote">Editable; nothing runs</small></div></li>
+            <li><span>02</span><div><strong data-i18n="flowPlan">Typed plan</strong><small data-i18n="flowPlanNote">Exact target and change</small></div></li>
+            <li><span>03</span><div><strong data-i18n="flowApprove">Approval</strong><small data-i18n="flowApproveNote">Required for risky actions</small></div></li>
+            <li><span>04</span><div><strong data-i18n="flowReceipt">Receipt</strong><small data-i18n="flowReceiptNote">Undo and redo stay bound</small></div></li>
+          </ol>
+          <div class="tape-footer">
+            <span data-i18n="providerBoundary">AI proposes</span>
+            <span class="flow-arrow" aria-hidden="true">→</span>
+            <strong data-i18n="hostBoundary">The editor decides</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-section" id="demo" aria-labelledby="demo-title">
+        <div class="section-heading">
+          <div>
+            <span class="section-kicker" data-i18n="demoKicker">GUIDED WORKSPACE</span>
+            <h2 id="demo-title" data-i18n="demoTitle">A safe interaction, not a source-code handoff.</h2>
+          </div>
+          <p data-i18n="demoIntro">Choose a workspace, then move through the same review checkpoints a person sees before an edit is committed.</p>
+        </div>
+
+        <div class="workspace-switcher" role="group" aria-label="Workspace selection" data-i18n-aria="workspaceSelection">
+          <button type="button" class="workspace-button is-active" data-workspace="pack" aria-pressed="true" data-i18n="workspacePack">Packaging workspace</button>
+          <button type="button" class="workspace-button" data-workspace="image" aria-pressed="false" data-i18n="workspaceImage">Image workspace</button>
+          <button type="button" class="workspace-button" data-workspace="video" aria-pressed="false" data-i18n="workspaceVideo">Video workspace</button>
+        </div>
+
+        <div class="demo-shell" data-demo-state="transcript" data-demo-workspace="pack">
+          <div class="demo-toolbar">
+            <div class="window-controls" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="demo-document">
+              <strong data-i18n="demoDocument">Sample project</strong>
+              <span data-i18n="demoFixture">synthetic fixture</span>
+            </div>
+            <div class="demo-version" lang="en">MK DEMO 1.0</div>
+          </div>
+
+          <div class="demo-body">
+            <div class="workspace-canvas">
+              <div class="workspace-panel pack-panel" data-workspace-panel="pack">
+                <div class="canvas-grid" aria-hidden="true"></div>
+                <svg class="dieline" viewBox="0 0 760 460" role="img" aria-labelledby="dieline-title dieline-desc">
+                  <title id="dieline-title" data-i18n="dielineTitle">Synthetic carton dieline</title>
+                  <desc id="dieline-desc" data-i18n="dielineDescription">A demo carton net with a selected title that moves after approval.</desc>
+                  <g class="cut-lines">
+                    <rect x="220" y="115" width="210" height="230" rx="3"></rect>
+                    <rect x="430" y="115" width="105" height="230" rx="3"></rect>
+                    <rect x="115" y="115" width="105" height="230" rx="3"></rect>
+                    <rect x="535" y="115" width="55" height="230" rx="3"></rect>
+                    <path d="M220 115V45H430V115M220 345V415H430V345"></path>
+                    <path d="M115 115V72H220V115M430 115V72H535V115"></path>
+                    <path d="M115 345V388H220V345M430 345V388H535V345"></path>
+                  </g>
+                  <g class="fold-lines">
+                    <path d="M115 115H590M115 345H590M220 45V415M430 72V388M535 115V345"></path>
+                  </g>
+                  <g class="demo-art">
+                    <circle cx="325" cy="180" r="35"></circle>
+                    <path d="M312 180c0-17 13-30 30-30-2 19-11 31-30 30zm0 0c-15-7-27-1-32 12 15 5 25 1 32-12z"></path>
+                    <text class="selected-title" x="325" y="250" text-anchor="middle">NORTHLINE</text>
+                    <text x="325" y="277" text-anchor="middle">SYNTHETIC SAMPLE</text>
+                    <rect x="265" y="295" width="120" height="20" rx="10"></rect>
+                  </g>
+                  <g class="registration-marks">
+                    <path d="M82 98h32M98 82v32M590 98h32M606 82v32M82 362h32M98 346v32M590 362h32M606 346v32"></path>
+                  </g>
+                </svg>
+                <div class="receipt-stamp" aria-hidden="true">RECEIPT<br>BOUND</div>
+              </div>
+
+              <figure class="workspace-panel image-panel" data-workspace-panel="image" hidden>
+                <img src="assets/image-workspace.png" alt="Actual MK Editor image workspace using a synthetic green shape fixture" data-i18n-alt="imageAlt" width="1536" height="895">
+                <figcaption data-i18n="imageCaption">Actual built workspace · synthetic shape fixture · no customer data</figcaption>
+              </figure>
+
+              <figure class="workspace-panel video-panel" data-workspace-panel="video" hidden>
+                <img src="assets/video-workspace.png" alt="Actual MK Editor video workspace using a synthetic Ask MK title card" data-i18n-alt="videoAlt" width="1536" height="895">
+                <figcaption data-i18n="videoCaption">Actual built workspace · synthetic video fixture · no customer data</figcaption>
+              </figure>
+            </div>
+
+            <aside class="command-console" aria-label="Guided command review" data-i18n-aria="commandReview">
+              <div class="console-head">
+                <span lang="en">ASK MK / REVIEW</span>
+                <span class="safe-state" data-i18n="noAutoRun">NO AUTO-RUN</span>
+              </div>
+              <blockquote class="command-line">Move the selected title 24 px right.</blockquote>
+              <div class="step-buttons" role="group" aria-label="Demo checkpoints" data-i18n-aria="demoCheckpoints">
+                <button type="button" class="step-button is-active" data-step="transcript" data-i18n="stepTranscript">Transcript</button>
+                <button type="button" class="step-button" data-step="plan" data-i18n="stepPlan">Plan</button>
+                <button type="button" class="step-button" data-step="approve" data-i18n="stepApprove">Approve</button>
+                <button type="button" class="step-button" data-step="receipt" data-i18n="stepReceipt">Receipt</button>
+              </div>
+              <div class="state-card" aria-live="polite">
+                <span class="state-index">01 / TRANSCRIPT</span>
+                <h3 class="state-title">Human words stay editable</h3>
+                <p class="state-description">The transcript can be corrected before any plan, queue entry, or document change exists.</p>
+                <div class="state-note">Nothing has changed.</div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="capability-section" aria-labelledby="capability-title">
+        <div class="capability-intro">
+          <span class="section-kicker" data-i18n="capabilityKicker">WHAT THE TOUR EXPLAINS</span>
+          <h2 id="capability-title" data-i18n="capabilityTitle">One studio, three production surfaces.</h2>
+        </div>
+        <div class="capability-ledger">
+          <article>
+            <span class="ledger-code">PACK / 01</span>
+            <h3 data-i18n="packTitle">Packaging</h3>
+            <p data-i18n="packBody">Parametric cartons and pouches, editable artwork, flat and 3D views, and explicit print checks.</p>
+            <small data-i18n="packBoundary">Demo: synthetic dieline only</small>
+          </article>
+          <article>
+            <span class="ledger-code">IMAGE / 02</span>
+            <h3 data-i18n="imageTitle">Image</h3>
+            <p data-i18n="imageBody">Selection, layout, crop, retouch, and controlled changes that stay reversible.</p>
+            <small data-i18n="imageBoundary">Demo: rendered screenshot only</small>
+          </article>
+          <article>
+            <span class="ledger-code">VIDEO / 03</span>
+            <h3 data-i18n="videoTitle">Video</h3>
+            <p data-i18n="videoBody">Clip moves, trims, splits, deletes, typed previews, and receipt-bound history.</p>
+            <small data-i18n="videoBoundary">Demo: rendered screenshot only</small>
+          </article>
+        </div>
+      </section>
+
+      <section class="boundary-section" id="boundary" aria-labelledby="boundary-title">
+        <div class="boundary-heading">
+          <span class="section-kicker" data-i18n="boundaryKicker">PUBLIC / PRIVATE LINE</span>
+          <h2 id="boundary-title" data-i18n="boundaryTitle">The demo is public. The product is not.</h2>
+          <p data-i18n="boundaryIntro">A browser must receive every client-side byte it runs. This repository therefore contains a clean-room tour, not a disguised build of the desktop app.</p>
+        </div>
+        <div class="boundary-table" role="table" aria-label="Public and private content boundary" data-i18n-aria="boundaryTableLabel">
+          <div class="boundary-row boundary-table-head" role="row">
+            <span role="columnheader" data-i18n="publicColumn">PUBLIC HERE</span>
+            <span role="columnheader" data-i18n="privateColumn">STAYS PRIVATE</span>
+          </div>
+          <div class="boundary-row" role="row">
+            <span role="cell" data-i18n="publicOne">Original tour HTML, CSS, and presentation-only JavaScript</span>
+            <span role="cell" data-i18n="privateOne">Desktop application source and production bundle</span>
+          </div>
+          <div class="boundary-row" role="row">
+            <span role="cell" data-i18n="publicTwo">Two rendered screenshots with synthetic fixtures</span>
+            <span role="cell" data-i18n="privateTwo">Models, adapters, templates, project files, and artwork masters</span>
+          </div>
+          <div class="boundary-row" role="row">
+            <span role="cell" data-i18n="publicThree">Capability summary and honest verification boundaries</span>
+            <span role="cell" data-i18n="privateThree">API keys, customer data, local paths, and internal evidence</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-section" aria-labelledby="closing-title">
+        <span class="closing-mark" aria-hidden="true">MK</span>
+        <div>
+          <span class="section-kicker" data-i18n="closingKicker">DEMO COMPLETE</span>
+          <h2 id="closing-title" data-i18n="closingTitle">Understand the workflow without taking the implementation.</h2>
+        </div>
+        <a class="primary-action" href="https://github.com/Mohamed3042/mk-editor-demo" data-i18n="openRepo">Open the public repository</a>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Mohamed Mahmoud</span>
+      <span data-i18n="footerNote">Public demo only · no product license granted</span>
+    </footer>
+
+    <script src="assets/demo.js"></script>
+  </body>
+</html>

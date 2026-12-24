@@ -1,0 +1,6 @@
+LIVE BROWSER_GATE GREEN | desktop=1440x900 | mobile=390x844 | locale=en+ar
+GEOMETRY first-view=PASS | rendered-images=PASS | mobile-overflow=0
+INTERACTION keyboard-tabs=PASS | bilingual-rtl=PASS | reduced-motion=PASS
+RUNTIME console-errors=0 | page-errors=0 | failed-requests=0 | external-requests=0 | horizontal-overflow=0
+PAGES status=built | commit=1b1083fbe79a41a7a9f0f27b60380a6bb7f549da | https_enforced=true
+DELIVERY url=https://mohamed3042.github.io/sheep-business-management-demo/ | HTTP=200 | bytes=14516 | SHA256=3b9b82b190edf06255b0b303e242d513e3f9c7dcc7ea4a9bdc7d8b26c6dd4a11 | exact_git_index=true

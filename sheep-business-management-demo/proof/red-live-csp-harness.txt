@@ -1,0 +1,4 @@
+LIVE BROWSER_GATE RED
+Page.wait_for_function: Refused to evaluate a string as JavaScript because unsafe-eval is not allowed by the live Content Security Policy.
+
+Measured on GitHub Pages after the image-loading fix. The harness was changed to CSP-safe property assertions and direct geometry measurement; the page policy was not weakened.

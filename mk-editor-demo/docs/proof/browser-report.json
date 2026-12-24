@@ -1,0 +1,26 @@
+{
+  "result": "PASS",
+  "url": "http://127.0.0.1:43120",
+  "checks": [
+    "desktop-load",
+    "privacy-boundary",
+    "simulation-disclosure",
+    "plan-state",
+    "approval-state",
+    "receipt-state",
+    "image-workspace",
+    "video-workspace",
+    "arabic-rtl",
+    "arabic-accessible-names",
+    "mobile-no-overflow",
+    "mobile-touch-targets",
+    "reduced-motion"
+  ],
+  "checkCount": 13,
+  "consoleAndRequestErrors": [],
+  "viewports": [
+    "1440x1000",
+    "390x844",
+    "900x700 reduced-motion"
+  ]
+}

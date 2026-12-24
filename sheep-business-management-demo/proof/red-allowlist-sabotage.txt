@@ -1,0 +1,4 @@
+DEMO_GATE RED | 121 passed | 1 failed
+FAIL privacy:exact-publish-allowlist: private-fixture.pdf
+
+Measured with a temporary PDF fixture before removal. The same gate must reject any file outside the sealed public allowlist.

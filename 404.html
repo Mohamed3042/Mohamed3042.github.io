@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nothing here</title>
+<meta name="robots" content="noindex">
+<script>
+  // three of the pages have a "not found" page of their own
+  var page = location.pathname.split('/')[1];
+  if (/^(mk-editor-demo|dr-reps-web-demo|flagship-portfolio-v2)$/.test(page) && !/\/404\.html$/.test(location.pathname)) location.replace('/' + page + '/404.html');
+</script>
+<style>html{background:#050607;color:#e9e6df;font:20px/1.6 system-ui}body{display:grid;place-items:center;min-height:100vh;margin:0;text-align:center}a{color:#f3b74a;display:inline-block;padding:12px}</style>
+<main><p>There is nothing at this address.<br><span lang="ar" dir="rtl">مفيش حاجة في العنوان ده.</span></p><a href="/flagship-portfolio/">Mohamed Mahmoud · محمد محمود</a></main>
+</html>

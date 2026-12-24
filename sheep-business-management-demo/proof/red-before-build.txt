@@ -1,0 +1,11 @@
+DEMO_GATE RED | 4 passed | 10 failed
+FAIL required:index.html: missing
+FAIL required:styles.css: missing
+FAIL required:app.js: missing
+FAIL required:README.md: missing
+FAIL required:.nojekyll: missing
+FAIL required:assets/sheep-dashboard.png: missing
+FAIL required:assets/sheep-paper-intake.png: missing
+FAIL required:assets/sheep-audit.png: missing
+FAIL required:assets/readex-arabic.woff2: missing
+FAIL required:assets/readex-latin.woff2: missing

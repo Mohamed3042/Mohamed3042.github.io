@@ -1,0 +1,5 @@
+ASSET_WATERMARK_GATE GREEN | 3/3 approved outputs | 0 metadata chunks | 0 trailing bytes
+dashboard | 3200x2024 | lower-band bilingual label baked | SSIM outside label band 0.997643
+herd | 1424x875 | lower-band bilingual label baked | SSIM outside label band 1.000000
+audit | 3200x2024 | lower-band bilingual label baked | SSIM outside label band 0.998979
+NOTE | SSIM compares public output against the held private input outside the lower 80-pixel label band; dashboard and audit include a color-profile normalization only.

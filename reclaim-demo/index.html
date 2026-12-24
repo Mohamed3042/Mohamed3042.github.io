@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en" data-demo-version="1.0.0">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#10171b">
+    <meta name="description" content="A safe, synthetic product tour for Reclaim, the private disk-space analyser.">
+    <meta name="robots" content="index,follow">
+    <meta property="og:title" content="Reclaim — public product tour">
+    <meta property="og:description" content="Try the scan, review, and reclaim loop with synthetic data. No files are accessed.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mohamed3042.github.io/reclaim-demo/">
+    <title>Reclaim — public product tour</title>
+    <link rel="icon" href="assets/reclaim-mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#demo">Skip to demo</a>
+
+    <div class="truth-strip" role="note">
+      <strong>SIMULATED DATA</strong>
+      <span>This public tour does not scan, upload, access, or delete files.</span>
+    </div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Reclaim home">
+        <img src="assets/reclaim-mark.svg" width="40" height="40" alt="">
+        <span>Reclaim</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#demo">Try the loop</a>
+        <a href="#proof">Measured profile</a>
+        <a href="https://mohamed3042.github.io/flagship-portfolio/en/work/reclaim/" target="_blank" rel="noopener noreferrer">Case study <span aria-hidden="true">↗</span></a>
+      </nav>
+      <span class="version-badge" aria-label="Demo version 1.0.0">Demo v1.0.0</span>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Private engine · public product tour</p>
+          <h1 id="hero-title">See what fills the drive.<br><span>Keep the choice.</span></h1>
+          <p class="hero-lede">Reclaim turns millions of file records into one deliberate loop: scan, inspect, review, then act. This page lets you feel that loop without touching a disk.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" id="hero-start" type="button">Start simulated scan</button>
+            <a class="button button-quiet" href="#boundary">See the privacy boundary</a>
+          </div>
+          <ul class="hero-facts" aria-label="Demo assurances">
+            <li><span aria-hidden="true">●</span> Fixed synthetic inventory</li>
+            <li><span aria-hidden="true">●</span> Zero telemetry</li>
+            <li><span aria-hidden="true">●</span> No filesystem permission</li>
+          </ul>
+        </div>
+
+        <aside class="loop-map" aria-label="Reclaim workflow">
+          <p class="loop-label">One visible loop</p>
+          <ol>
+            <li class="is-active" data-loop-step="scan"><span>Scan</span><small>Find the weight</small></li>
+            <li data-loop-step="see"><span>See</span><small>Read exact paths</small></li>
+            <li data-loop-step="review"><span>Review</span><small>Keep the decision</small></li>
+            <li data-loop-step="reclaim"><span>Reclaim</span><small>Measure the change</small></li>
+          </ol>
+        </aside>
+      </section>
+
+      <section class="demo-section" id="demo" aria-labelledby="demo-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Interactive simulator</p>
+            <h2 id="demo-title">A full drive, made reviewable.</h2>
+          </div>
+          <p>Run the fake scan, select the two mint-labelled cache rows, and review the exact synthetic paths before simulating Recycle Bin.</p>
+        </div>
+
+        <div class="app-shell" aria-label="Reclaim synthetic application demo">
+          <div class="app-titlebar">
+            <div class="app-brand">
+              <img src="assets/reclaim-mark.svg" width="28" height="28" alt="">
+              <strong>Reclaim</strong>
+              <span class="app-version">v1.1</span>
+            </div>
+            <p id="scan-status" aria-live="polite">Ready for a simulated scan</p>
+            <span class="demo-chip">SIMULATION</span>
+          </div>
+
+          <div class="scan-progress" id="scan-progress" aria-hidden="true"><span></span></div>
+
+          <div class="drive-overview">
+            <div class="drive-readout">
+              <div class="capacity-ring" id="capacity-ring" aria-hidden="true"><span>C:</span></div>
+              <div>
+                <p class="drive-name">DemoDrive · NTFS</p>
+                <p><strong id="free-space">310.0 GB</strong> free of 1.86 TB</p>
+              </div>
+            </div>
+            <div class="strata-wrap">
+              <div class="strata-labels">
+                <span>Storage map</span>
+                <span id="used-space">1.55 TB used</span>
+              </div>
+              <div class="storage-strata" id="storage-strata" aria-label="Synthetic drive storage distribution">
+                <span class="stratum stratum-video" style="--size: 28%" title="Video"></span>
+                <span class="stratum stratum-downloads" style="--size: 17%" title="Downloads"></span>
+                <span class="stratum stratum-cache" style="--size: 12%" title="Caches"></span>
+                <span class="stratum stratum-projects" style="--size: 20%" title="Projects"></span>
+                <span class="stratum stratum-system" style="--size: 23%" title="System and other"></span>
+              </div>
+              <div class="strata-key" aria-hidden="true">
+                <span><i class="key-video"></i>Video</span>
+                <span><i class="key-downloads"></i>Downloads</span>
+                <span><i class="key-cache"></i>Caches</span>
+                <span><i class="key-projects"></i>Projects</span>
+                <span><i class="key-system"></i>System + other</span>
+              </div>
+            </div>
+            <button class="button button-dark" id="scan-button" type="button">Run simulated scan</button>
+          </div>
+
+          <div class="inventory-toolbar">
+            <div class="segmented" role="group" aria-label="Inventory filter">
+              <button type="button" class="is-active" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" data-filter="folders" aria-pressed="false">Folders</button>
+              <button type="button" data-filter="review" aria-pressed="false">Reviewable</button>
+            </div>
+            <p class="toolbar-hint"><span class="hint-dot"></span>Mint labels mark regenerable demo data</p>
+            <button class="text-button" id="reset-button" type="button">Reset demo</button>
+          </div>
+
+          <div class="inventory" aria-label="Synthetic storage inventory">
+            <div class="inventory-head" aria-hidden="true">
+              <span>Select</span>
+              <span>Name and synthetic path</span>
+              <span>What it is</span>
+              <span>Size</span>
+              <span>Status</span>
+            </div>
+            <div id="inventory-rows"></div>
+          </div>
+
+          <div class="selection-dock" id="selection-dock" aria-live="polite">
+            <div>
+              <strong id="selection-count">No items selected</strong>
+              <span id="selection-size">Choose a reviewable row to continue</span>
+            </div>
+            <div class="dock-actions">
+              <button class="button button-dark" id="reveal-button" type="button" disabled>Simulate reveal</button>
+              <button class="button button-primary" id="review-button" type="button" disabled>Review selection</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="demo-footnotes">
+          <p><strong>No hidden hand:</strong> row click selects; only labelled buttons navigate the flow.</p>
+          <p><strong>No destructive shortcut:</strong> this tour offers a simulated Recycle Bin step only.</p>
+          <p><strong>No real paths:</strong> every item belongs to the fictional <code>C:\Users\Demo\</code> profile.</p>
+        </div>
+      </section>
+
+      <section class="proof-section" id="proof" aria-labelledby="proof-title">
+        <div class="section-heading proof-heading">
+          <div>
+            <p class="eyebrow">Measured product profile</p>
+            <h2 id="proof-title">The numbers belong to real runs.<br>The demo inventory does not.</h2>
+          </div>
+          <p>Machine-specific receipts define the performance profile. They are not promises for every drive.</p>
+        </div>
+
+        <div class="proof-grid">
+          <article class="proof-card proof-card-featured">
+            <p class="proof-kicker">Windows · NTFS</p>
+            <p class="proof-number">3.7<span>s</span></p>
+            <h3>Warm whole-volume scan</h3>
+            <p>1.86 TB · 2.62 million files. Cold runs measured 9–12 seconds on the development machine.</p>
+          </article>
+          <article class="proof-card">
+            <p class="proof-kicker">Accuracy sample</p>
+            <p class="proof-number">0.0001<span>%</span></p>
+            <h3>Measured folder drift</h3>
+            <p>Compared with an independent Windows folder-size pass while the drive remained live.</p>
+          </article>
+          <article class="proof-card">
+            <p class="proof-kicker">macOS · APFS</p>
+            <p class="proof-number">54.17<span>s</span></p>
+            <h3>Parallel home scan</h3>
+            <p>About 1.77 million files. A different filesystem gets a different, honestly named method.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="boundary-section" id="boundary" aria-labelledby="boundary-title">
+        <div class="boundary-copy">
+          <p class="eyebrow">Public / private boundary</p>
+          <h2 id="boundary-title">The product can be understood without publishing its engine.</h2>
+          <p>Production source code is not included. The browser code here only animates fixed sample records and cannot become the desktop scanner.</p>
+        </div>
+        <div class="boundary-table" role="table" aria-label="Public and private project boundary">
+          <div class="boundary-row boundary-head" role="row">
+            <span role="columnheader">Public here</span>
+            <span role="columnheader">Private product</span>
+          </div>
+          <div class="boundary-row" role="row">
+            <span role="cell">Synthetic interaction model</span>
+            <span role="cell">Filesystem scan engine</span>
+          </div>
+          <div class="boundary-row" role="row">
+            <span role="cell">Measured profile summary</span>
+            <span role="cell">Protection and deletion implementation</span>
+          </div>
+          <div class="boundary-row" role="row">
+            <span role="cell">Evaluation-only presentation files</span>
+            <span role="cell">Desktop host and source history</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-brand">
+        <img src="assets/reclaim-mark.svg" width="32" height="32" alt="">
+        <div><strong>Reclaim</strong><span>Public product tour by Mohamed Mahmoud</span></div>
+      </div>
+      <div class="footer-links">
+        <a href="PRIVACY.md">Privacy</a>
+        <a href="SECURITY.md">Security</a>
+        <a href="https://github.com/Mohamed3042/reclaim-demo" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </footer>
+
+    <dialog id="review-dialog" aria-labelledby="review-title">
+      <div class="dialog-topline"><span>SIMULATED REVIEW</span><button class="icon-button" id="close-dialog" type="button" aria-label="Close review">×</button></div>
+      <h2 id="review-title">Move the selected demo items to the Recycle Bin?</h2>
+      <p>This changes only the synthetic numbers on this page. No file operation exists in the public demo.</p>
+      <div id="review-list" class="review-list"></div>
+      <div class="dialog-total"><span>Simulated recovery</span><strong id="review-total">0 GB</strong></div>
+      <div class="dialog-actions">
+        <button class="button button-quiet" id="cancel-dialog" type="button">Keep everything</button>
+        <button class="button button-primary" id="confirm-reclaim" type="button">Simulate Recycle Bin</button>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  </body>
+</html>

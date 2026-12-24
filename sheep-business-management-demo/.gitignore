@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+proof/debug-*.png
+tools/render_watermarked_assets.py
+assets/sheep-dashboard.png
+assets/sheep-herd.png
+assets/sheep-audit.png
+assets/sheep-paper-intake.png
+assets/sheep-cycle.png

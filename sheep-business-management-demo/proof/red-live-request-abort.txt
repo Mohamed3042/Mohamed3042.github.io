@@ -1,0 +1,4 @@
+LIVE BROWSER_GATE RED
+AssertionError: Failed requests: GET /assets/synthetic-herd.png: net::ERR_ABORTED
+
+Measured on the first deployed Pages build before replacing the fixed-delay image swap with load-aware rendering and an explicit decoded-image wait.

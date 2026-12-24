@@ -1,0 +1,14 @@
+DEMO_GATE GREEN | 155 passed | 0 failed
+CHECKER proof-scan=enabled | exact-publish-allowlist=PASS | pycache-exemption=removed | pycache-sabotage=REJECTED
+CLAIMS 85-head=bounded | individual-records=qualified | reviewed-intake=atomic-all-or-none | atomic-label=en+ar
+ACCESSIBILITY skip-link=keyboard-visible+capture-hidden | rtl-tabs=mirrored | mobile-nav=visible
+RUNTIME decoded-stage-images=PASS | fixed-delay-image-swap=removed
+LIVE Pages=HTTP-200+byte-exact | CSP-safe-harness=PASS | request-aborts=0
+CHANGELOG highlighted-live-shot=PASS | note-boundary=PASS
+
+BROWSER_GATE GREEN | desktop=1440x900 | mobile=390x844 | locale=en+ar
+GEOMETRY first-view=PASS | rendered-images=PASS | mobile-overflow=0
+INTERACTION keyboard-tabs=PASS | bilingual-rtl=PASS | reduced-motion=PASS
+RUNTIME console-errors=0 | page-errors=0 | failed-requests=0 | external-requests=0 | horizontal-overflow=0
+
+IMPECCABLE_DETECTOR []

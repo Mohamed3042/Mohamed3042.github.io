@@ -1,0 +1,4 @@
+BROWSER_GATE RED
+AssertionError: Mobile page overflows horizontally by 342px.
+
+Measured at a 390×844 viewport before the responsive image-height and tab-sizing fix.
