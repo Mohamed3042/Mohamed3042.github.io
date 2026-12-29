@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.mohamed3042.cinema",
+      "sha256_cert_fingerprints": [
+        "FC:49:97:B7:A5:1C:A1:69:67:06:8F:C7:89:F1:F2:14:6B:0E:E1:2B:E1:EA:8C:49:3A:45:7A:54:0F:23:8C:85"
+      ]
+    }
+  }
+]
