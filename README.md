@@ -20,8 +20,7 @@ Step into any of them: it opens in the browser, nothing to install.
 [![A red ring rises out of the black like the edge of a planet at sunrise. It is the gauge of a nearly full drive, seen from very near.](art/still-2.webp)](https://mohamed3042.github.io/reclaim-demo/)
 
 **[Reclaim](https://mohamed3042.github.io/reclaim-demo/)** finds the room in a full computer<br>
-**[MK Editor](https://mohamed3042.github.io/mk-editor-demo/)** a film studio, open to try<br>
-**[Dr Reps](https://mohamed3042.github.io/dr-reps-web-demo/)** a shop that hunts the best price
+**[MK Editor](https://mohamed3042.github.io/mk-editor-demo/)** a film studio, open to try
 
 [![A dark gallery wall under four warm lamps: a turtle on a blue wave, a linocut, a knotted cloth, and in the widest gold frame the next page.](art/still-4.webp)](https://mohamed3042.github.io/nub-fine-arts-concept/)
 
